@@ -40,3 +40,4 @@ def load(a):
 
 a=transform(r)
 load(a)
+print("finally done")
